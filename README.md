@@ -65,3 +65,6 @@ When prompted, sign in with your Autotouch account via OAuth. See the [MCP Conne
 ## License
 
 [MIT](LICENSE)
+
+- **VS Code Marketplace:** https://marketplace.visualstudio.com/items?itemName=autotouch-ai.autotouch-ai
+- **Open VSX Registry:** https://open-vsx.org/extension/autotouch-ai/autotouch-ai
