@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-package:
+    name: Test and package VSIX
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Package VSIX with vsce
+        run: npx --yes @vscode/vsce package --no-dependencies
+
+      - name: Verify VSIX artifact
+        run: |
+          ls -lh *.vsix
+          test -f autotouch-ai-*.vsix

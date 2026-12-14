@@ -1,0 +1,79 @@
+{
+  "name": "autotouch-ai",
+  "displayName": "Autotouch AI",
+  "description": "Connect Autotouch AI to VS Code via MCP and search leads and companies from your editor.",
+  "version": "0.1.0",
+  "publisher": "autotouch-ai",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://www.autotouch.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Autotouch-AI/autotouch-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Autotouch-AI/autotouch-vscode/issues"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "keywords": [
+    "autotouch",
+    "mcp",
+    "sales",
+    "outbound",
+    "crm",
+    "leads",
+    "ai-agent"
+  ],
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "main": "./src/extension.js",
+  "activationEvents": [],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "vsce package"
+  },
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "autotouch-mcp",
+        "label": "Autotouch AI MCP Server"
+      }
+    ],
+    "commands": [
+      {
+        "command": "autotouch.setApiKey",
+        "title": "Autotouch: Set Developer API Key"
+      },
+      {
+        "command": "autotouch.searchLeads",
+        "title": "Autotouch: Search Leads"
+      },
+      {
+        "command": "autotouch.searchCompanies",
+        "title": "Autotouch: Search Companies"
+      },
+      {
+        "command": "autotouch.copyMcpConfig",
+        "title": "Autotouch: Copy MCP Server Config"
+      },
+      {
+        "command": "autotouch.openDocs",
+        "title": "Autotouch: Open Documentation"
+      }
+    ],
+    "configuration": {
+      "title": "Autotouch AI",
+      "properties": {
+        "autotouch.apiBaseUrl": {
+          "type": "string",
+          "default": "https://app.autotouch.ai/api",
+          "description": "Base URL for the Autotouch Developer API."
+        }
+      }
+    }
+  }
+}
