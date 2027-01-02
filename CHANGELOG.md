@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Updated extension README to reflect unified-context platform positioning and optional rep approval.
+
 # Changelog
 
 All notable changes to the **Autotouch AI** VS Code extension are documented in this file.

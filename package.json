@@ -2,7 +2,7 @@
   "name": "autotouch-ai",
   "displayName": "Autotouch AI",
   "description": "Connect Autotouch AI to VS Code via MCP and search leads and companies from your editor.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "autotouch-ai",
   "license": "MIT",
   "icon": "icon.png",
